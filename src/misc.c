@@ -131,7 +131,7 @@ void ClearAndGameOver(void)
   case 150:
     UnLoadStageData();
     Root->Cnt = -1;
-    if (Root->MainFlag == MainClear) {
+    if (no != 1) {
       Root->Stage ++;
       if (Root->Stage == 6) {
 	Root->Stage = 0;

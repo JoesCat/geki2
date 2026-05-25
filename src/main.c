@@ -32,6 +32,11 @@ void MainLoop(void)
         case KeyUp:    Root->Key |= KUp;    break;
         case KeyDown:  Root->Key |= KDown;  break;
         case KeyPause: Root->Key |= KPause; break;
+        case KeyQuit:
+          if (Root->MainFlag != MainOpening) {
+            Root->MainFlag = MainOpening;
+          }
+          break;
         default:                            break;
         }
         break;
