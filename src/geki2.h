@@ -20,7 +20,9 @@
 #define KeyRight KXL_KEY_Right
 #define KeyLeft  KXL_KEY_Left
 #define KeyShot  KXL_KEY_z
+#define KeyShot2 KXL_KEY_Space
 #define KeyPause KXL_KEY_s
+#define KeyQuit  KXL_KEY_Escape
 
 /** キーマスク **/
 #define KNone      0

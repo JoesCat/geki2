@@ -26,6 +26,7 @@ void MainLoop(void)
       case KXL_EVENT_KEY_PRESS: /*キー押した*/
         switch (KXL_GetKey()) {
         case KeyShot:  Root->Key |= KShot;  break;
+        case KeyShot2: Root->Key |= KShot;  break;
         case KeyLeft:  Root->Key |= KLeft;  break;
         case KeyRight: Root->Key |= KRight; break;
         case KeyUp:    Root->Key |= KUp;    break;
@@ -37,6 +38,7 @@ void MainLoop(void)
       case KXL_EVENT_KEY_RELEASE: /*キー離した*/
         switch (KXL_GetKey()) {
         case KeyShot:  Root->Key &= KShotMask;  break;
+        case KeyShot2: Root->Key &= KShotMask;  break;
         case KeyLeft:  Root->Key &= KLeftMask;  break;
         case KeyRight: Root->Key &= KRightMask; break;
         case KeyUp:    Root->Key &= KUpMask;    break;

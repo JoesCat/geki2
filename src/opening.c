@@ -24,7 +24,7 @@ char *menu_str[]={
   " ",
   " ",
   "move   - Cursor Up or Down",
-  "select - z                ",
+  "select - z or Space       ",
   ""
 };
 char *key_str[] = {
@@ -34,7 +34,7 @@ char *key_str[] = {
   "Down  - Cursor Down ",
   "Right - Cursor Right",
   "Left  - Cursor Left ",
-  "Shot  - z           ",
+  "Shot  - z or Space  ",
   "Pause - s           ",
   ""
 };
