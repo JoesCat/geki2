@@ -6,7 +6,7 @@
 /**********************
   スコアランキング
  **********************/
-int ScoreRanking(void)
+void ScoreRanking(void)
 {
   Uint16 i, j, k;
   struct passwd *pw;
