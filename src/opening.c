@@ -56,6 +56,9 @@ Bool Opening(void)
   Uint16 i, j;
   char buff[65];
 
+  /* stop all BGM playback */
+  KXL_PlaySound(0, KXL_SOUND_STOP_ALL);
+
   /* title */
   KXL_Rect rect = {AREA_LX, AREA_LY, DRAW_WIDTH, DRAW_HEIGHT};
   KXL_ClearFrame(rect);
