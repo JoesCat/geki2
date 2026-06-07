@@ -1,49 +1,85 @@
-Release Version 2.0.3 [8/12/2001]
-        - The description mistake of a dependency with the library in a spec file was corrected.
+Unreleased 2.0.9 [2026jun06] Nathan Mills <Quipyowert2@users.noreply.github.com>
+	- Add note about source file encoding.
+	- Fix non-void function 'ScoreRanking' should return a value.
+	- Convert source from EUC-JP to UTF-8.
+	- Fix buffer overflows when constructing filenames.
+	- Merge five downstream Debian patches:
+	    (partial) 000_install_paths.diff, 020_shot_keys.diff,
+	    020_game.diff, 098_no_bgm_mixup.diff, 099_gcc14.patch
+	- Fixes to configure.ac to allow for building geki2
 -------------------------------------------------------------------------------
-Release Version 2.0.1 [15/08/2001]
-        - bug of configure script was corrected.
+Release 2.0.8 [2021sep30] Nathan Mills <Quipyowert2@users.noreply.github.com>
+	- Fix another pointer sign warning.
 -------------------------------------------------------------------------------
-Release Version 2.0.0 [13/08/2001]
+Release 2.0.7 [2021sep29] Nathan Mills <Quipyowert2@users.noreply.github.com>
+	- Fix some pointer sign warnings
+-------------------------------------------------------------------------------
+Release 2.0.6 [2020aug26] Nathan Mills <Quipyowert2@users.noreply.github.com>
+	- Fix missing levels when installing with make install
+-------------------------------------------------------------------------------
+Release 2.0.5 [2020mar06] Nathan Mills <Quipyowert2@users.noreply.github.com>
+	- Initialize Root->My and Root->Your arrays with zero
+-------------------------------------------------------------------------------
+Release 2.0.4 [2019dec22] Nathan Mills <Quipyowert2@users.noreply.github.com>
+	- Install levels along with the game
+	- Replace obsolete Copyright tag with License tag
+	- Initialize StageLoop so Valgrind doesn't warn about it
+	- Fix missing return values in a few functions
+	- Fix some -Wformat warnings using %lu, %hhu, and %hu
+	- Fix implicit declarations of strcpy, memcpy, time
+	- Fix possible crash with fscanf
+	- Fix 3kb memory leak
+	- Fix 1.5kb memory leak
+-------------------------------------------------------------------------------
+Release 2.0.3 [2001dec08] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
+	- The description mistake of a dependency with the library in a spec file was corrected.
+-------------------------------------------------------------------------------
+Release 2.0.1-2 [2001aug29] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
+	- first build
+-------------------------------------------------------------------------------
+Release 2.0.1 [2001aug15] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
+	- bug of configure script was corrected.
+-------------------------------------------------------------------------------
+Release 2.0.0 [2001aug13] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- It is the KXL 1.x.x version.
 	- changed into bmp from xpm.
 -------------------------------------------------------------------------------
-Release Version 1.0.0 [27/05/2001]
+Release 1.0.0 [2001may27] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- A Stage 6 is added.
 	- BGM is added.
 -------------------------------------------------------------------------------
-Release Version 0.9.8 [16/04/2001]
+Release 0.9.8 [2001apr16] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- BGM was changed for every stage. 
 	- A part of enemy was corrected and added. 
 	- An enemy's offensive balance was adjusted. 
 	- A part of background was corrected. 
 	- The title was changed. 
 -------------------------------------------------------------------------------
-Release Version 0.9.0 [07/04/2001]
+Release 0.9.0 [2001apr07] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- It was made to correspond to KXL.
 	- It was made to correspond to configure script.
 -------------------------------------------------------------------------------
-Release Version 0.8.7 [11/02/2001]
+Release 0.8.7 [2001feb11] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- The number of repetitions of a stage was added to ranking.
 	- The change of an item was made random.
 	- A few backgrounds of a stage 2 were corrected.
 	- The text in opening was made colorful.
 -------------------------------------------------------------------------------
-Release Version 0.8.6 [29/01/2001]
+Release 0.8.6 [2001jan29] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- The last stage was added.
 	- BGM was changed.
 	- When a self-opportunity was damaged,
 	  only one stage was made to lower power.
 -------------------------------------------------------------------------------
-Release Version 0.8.2 [27/10/2000]
+Release 0.8.2 [2000oct27] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- Score ranking was added.
 	- The background of a stage 4 was corrected.
 -------------------------------------------------------------------------------
-Release Version 0.8.0 [22/10/2000]
+Release 0.8.0 [2000oct22] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- The stage 4 was completed.
 	- The enemy was added.
 -------------------------------------------------------------------------------
-Release Version 0.6.3 [14/10/2000]
+Release 0.6.3 [2000oct14] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- The map of a stage 3 was changed.
 	- When the arms of a self-opportunity acquired the same item in
 	  the state of Max, the penetration cartridge was discharged in
@@ -51,14 +87,13 @@ Release Version 0.6.3 [14/10/2000]
 	- The number of self-opportunities was increased according to
 	  the score.
 -------------------------------------------------------------------------------
-Release Version 0.6.2 [17/09/2000]
+Release 0.6.2 [2000sep17] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- The stage 3 was added in test.
 	- The enemy was added.
 -------------------------------------------------------------------------------
-Release Version 0.6.1 [16/09/2000]
+Release 0.6.1 [2000sep16] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- The specification of a data file was changed.
 	- Difficulty was changed.
 -------------------------------------------------------------------------------
-Release Version 0.6.0 [19/08/2000]
+Release 0.6.0 [2000aug19] Katsuyoshi Sato <fc3srx7@mwnet.or.jp>
 	- first (pre)release version
-	

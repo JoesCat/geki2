@@ -6,16 +6,16 @@ Summary      : Geki2, a video-oriented game
 Name         : %{name}
 Version      : %{version}
 Release      : %{release}
-License      : GPL
+License      : GPLv2+
 Group        : Amusements/Games
-Source       : http://www2.mwnet.or.jp/~fc3srx7/download/%{name}-%{version}.tar.gz
-URL          : http://www2.mwnet.or.jp/~fc3srx7/
+Source       : https://github.com/Quipyowert2/geki2/archive/%{version}/%{name}-%{version}.tar.gz
+URL          : https://github.com/Quipyowert2/geki2
 BuildRoot    : /var/tmp/%{name}-%{version}-root
 
 Requires     : kxl >= 1.1.1
 
 %description
-2D length scroll shooting game
+2D X Windows side scrolling shooting space game.
 
 %prep
 rm -rf ${RPM_BUILD_ROOT}
@@ -47,33 +47,3 @@ rm -rf ${RPM_BUILD_ROOT}
 %config(noreplace) %{_prefix}/share/geki2/data/.score
 
 %changelog
-* Thu Sep 30 2021 Nathan Mills <Quipyowert2@users.noreply.github.com>
-- (2.0.8-1)
-- Fix another pointer sign warning.
-* Wed Sep 29 2021 Nathan Mills <Quipyowert2@users.noreply.github.com>
-- (2.0.7-1)
-- Fix some pointer sign warnings
-* Wed Aug 26 2020 Nathan Mills <Quipyowert2@users.noreply.github.com>
-- (2.0.6-1)
-- Fix missing levels when installing with make install
-* Fri Mar 6 2020 Nathan Mills <Quipyowert2@users.noreply.github.com>
-- (2.0.5-1)
-- Initialize Root->My and Root->Your arrays with zero
-* Sun Dec 22 2019 Nathan Mills <Quipyowert2@users.noreply.github.com>
-- (2.0.4-1)
-- Install levels along with the game
-- Replace obsolete Copyright tag with License tag
-- Initialize StageLoop so Valgrind doesn't warn about it
-- Fix missing return values in a few functions
-- Fix some -Wformat warnings using %lu, %hhu, and %hu
-- Fix implicit declarations of strcpy, memcpy, time
-- Fix possible crash with fscanf
-- Fix 3kb memory leak
-- Fix 1.5kb memory leak
-* Sat Dec 8 2001 SATO Katsuyoshi <fc3srx7@mwnet.or.jp>
-- (2.0.3-1)
-- The description mistake of a dependency with the library in a spec file was corrected.
-
-* Wed Aug 29 2001 SATO Katsuyoshi <fc3srx7@mwnet.or.jp>
-- (2.0.1-2)
-- first build

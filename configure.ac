@@ -8,10 +8,13 @@ AC_PROG_CC
 AC_PROG_MAKE_SET
 
 dnl Checks for libraries.
-dnl Replace `main' with a function in -lKXL:
-AC_CHECK_LIB(KXL, main)
+AC_CHECK_HEADER([KXL.h],
+  [AC_SEARCH_LIBS([KXL_ReadU32],[KXL KXL0],
+    [AC_DEFINE(HAVE_LIBKXL, [1], [Have libKXL version 0.0.0])
+     found_libKXL_pkg=yes
+    ],[AC_MSG_ERROR([*** Please install libKXL development package, then try again])])
+  ], [AC_MSG_ERROR([*** Please install libKXL development package, then try again])])
 AC_PATH_XTRA
-AM_PATH_KXL
 
 dnl Checks for header files.
 AC_HEADER_STDC
